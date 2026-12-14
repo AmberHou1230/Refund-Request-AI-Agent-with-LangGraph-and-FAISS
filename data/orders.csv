@@ -1,0 +1,2 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,total_amount,status,delivery_date,shipping_address
+ORD001,CUST001,PROD001,2026-12-01,1,25.00,25.00,Delivered,2026-12-04,1 Demo Lane

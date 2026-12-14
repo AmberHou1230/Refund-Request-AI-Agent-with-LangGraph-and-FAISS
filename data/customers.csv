@@ -1,0 +1,2 @@
+customer_id,first_name,last_name,email,phone,address_line1,address_line2,city,state,zip_code,country,date_joined,customer_tier
+CUST001,Demo,Customer,demo@example.invalid,555-0100,1 Demo Lane,Unit 1,Demo City,WA,98000,US,2024-01-01,Standard
