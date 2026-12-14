@@ -1,0 +1,7 @@
+credentials:
+  openai:
+    api_key: "your_openai_api_key_here"
+    model_name: "gpt-4o-mini"
+    temperature: 0.1
+email:
+  sender_email: "demo@example.invalid"
