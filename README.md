@@ -74,4 +74,3 @@ streamlit run chatbot_app.py
 
 Ask about order `ORD001` for `demo@example.invalid`. Adjust the synthetic dates when testing specific return windows. Build the FAISS index locally from the bundled SOPs and only use that trusted local index. OpenAI requests may incur usage charges.
 
-Source: supplied **Build a Refund Request AI Agent using LangGraph and FAISS** solution materials.
